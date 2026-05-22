@@ -1,6 +1,6 @@
 # demo-project
 
-A simple Python utilty for greeting users.
+A simple Python utility for greeting users.
 
 ## Usage
 
@@ -8,11 +8,11 @@ A simple Python utilty for greeting users.
 python greet.py Alice
 ```
 
-## Instalation
+## Installation
 
 No dependencies required. Just run with Python 3.
 
-## Feautres
+## Features
 
 - Greet any user by name
-- Defaults to "World" if no name is provied
+- Defaults to "World" if no name is provided
